@@ -21,3 +21,5 @@ Web apps, including a Nuit de l'Info 2026 museum project with an MCP server.
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/omar-medvall-ahmed-med/)
+
+Email: mdvallahmedomar@gmail.com
