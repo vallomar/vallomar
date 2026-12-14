@@ -1,3 +1,5 @@
+[<img src="assets/header.svg" width="820" alt="OmarMedvall: Python automation, applied ML and full-stack development" />](https://github.com/vallomar)
+
 # Hi, I'm Omar
 
 **Data scientist & software developer | Python automation, applied ML & full-stack development** · `@vallomar`
@@ -5,6 +7,19 @@
 I build applications end to end, from data ingestion and workflow automation to the interface people use. I apply machine learning to document summarization and question answering with Hugging Face models, build tooling for packet capture and traffic analysis, and draw on mathematics for statistical learning in Python and R. My ML coursework includes implementing a feedforward neural network and backpropagation in NumPy. I built my bachelor’s project in Java with Spring Boot. I also make web apps and games inspired by Mauritania.
 
 [Repos](https://github.com/vallomar?tab=repositories) · [Apps and games](#apps-and-games) · [Achievements](#github-achievements)
+
+
+## GitHub at a glance
+
+[<img src="assets/trophy-case.svg" width="820" alt="GitHub achievements earned: Pull Shark ×2, YOLO, Quickdraw" />](https://github.com/vallomar?tab=achievements)
+
+[<img src="assets/stats.svg" width="820" alt="Public GitHub snapshot on December 14, 2026: 30 public repositories and 4 followers" />](https://github.com/vallomar)
+
+[<img src="assets/languages.svg" width="820" alt="Selected project languages: Python, Java, TypeScript, JavaScript, Kotlin; plus R for statistical learning" />](#selected-repositories)
+
+[<img src="assets/streak.svg" width="820" alt="24 consecutive contribution days on GitHub, November 21 to December 14, 2026" />](https://github.com/vallomar)
+
+[View current activity on GitHub](https://github.com/vallomar)
 
 ---
 
