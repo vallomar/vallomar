@@ -2,7 +2,7 @@
 
 **Data scientist and software developer** · `@vallomar`
 
-I build Python tools for messy data, web apps, and games inspired by Mauritania.
+I build Python applications that automate workflows and turn messy data into tools people can use. My projects include text summarization and question answering with Hugging Face models, network packet analysis tools, web apps, and games inspired by Mauritania. I bring a background in mathematics to statistical learning in Python and R.
 
 [Repos](https://github.com/vallomar?tab=repositories) · [Apps and games](#apps-and-games) · [Achievements](#github-achievements)
 
@@ -10,10 +10,14 @@ I build Python tools for messy data, web apps, and games inspired by Mauritania.
 
 ## Tools I use
 
-![Python, TypeScript, React, Vite, SQLite, Supabase, Git and GitHub](https://skillicons.dev/icons?i=python,ts,react,vite,sqlite,supabase,git,github&perline=4)
+![Python, R, TypeScript, React, Vite, SQLite, Supabase, Git and GitHub](https://skillicons.dev/icons?i=python,r,ts,react,vite,sqlite,supabase,git,github&perline=5)
 
-**Data & ML:** Python, pandas, Streamlit, Hugging Face Transformers  
-**Web & data stores:** TypeScript, React, Vite, SQLite, Supabase  
+![Network security and packet analysis](https://img.shields.io/badge/Networking-Packet%20analysis-176b55?style=flat-square)
+
+**Python & automation:** Workflow tools, data processing with pandas, and Streamlit apps  
+**Machine learning & statistics:** Hugging Face Transformers, R, and statistical learning  
+**Networking & security:** Packet capture and traffic analysis  
+**Web & data stores:** TypeScript, React, Vite, SQLite, and Supabase  
 **Workflow:** Git and GitHub
 
 ---
