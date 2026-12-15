@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="mailto:mdvallahmedomar@gmail.com"><img src="https://img.shields.io/badge/Email-mdvallahmedomar%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: mdvallahmedomar@gmail.com" /></a>
   <a href="https://www.linkedin.com/in/omar-medvall-ahmed-med"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://mauriserv.org"><img src="https://img.shields.io/badge/MauriServ-Website-0a5a73?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MauriServ" /></a>
   <a href="https://apps.apple.com/la/app/%D8%A7%D9%84%D8%A8%D9%88%D9%82-lbo9/id6788032205"><img src="https://img.shields.io/badge/App%20Store-My%20apps-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" /></a>
@@ -30,6 +31,8 @@ class Omar:
     also_build = ["Full-stack web apps", "iOS & Android games"]
     team       = "Captain of MAURINIGHT · Nuit de l'Info"
     languages  = ["Arabic", "Hassaniya", "French", "English"]
+
+    contact    = "mdvallahmedomar@gmail.com"
 
     def open_to(self):
         return ["internships", "freelance", "open-source collaborations"]
@@ -193,6 +196,7 @@ I build and study network and security tools in Python. I only test them on my o
 </p>
 
 <p align="center">
+  <a href="mailto:mdvallahmedomar@gmail.com"><img src="https://img.shields.io/badge/Email%20me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/omar-medvall-ahmed-med"><img src="https://img.shields.io/badge/Let's%20connect-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/vallomar?tab=repositories"><img src="https://img.shields.io/badge/Explore-All%20repositories-e9c46a?style=flat-square&logo=github&logoColor=0d1117" alt="All repositories" /></a>
 </p>
