@@ -136,7 +136,7 @@
   <img src="https://raw.githubusercontent.com/vallomar/vallomar/output/stats.svg" width="100%" alt="Top languages and GitHub stats" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=vallomar&hide_border=true&background=0d1117&ring=e9c46a&fire=e9c46a&currStreakLabel=e9c46a&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" width="100%" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=vallomar&hide_border=true&background=0d1117&ring=e9c46a&fire=e9c46a&currStreakLabel=e9c46a&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" width="70%" alt="Contribution streak" />
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/vallomar/vallomar/output/activity.svg" width="100%" alt="Contributions over the last 60 days" />
