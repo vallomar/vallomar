@@ -57,10 +57,17 @@ function statsCard(u) {
     ['♥', 'Followers', u.followers.totalCount],
   ];
   // languages by total bytes
+  // Programming languages only: markup/docs (HTML, CSS, TeX…) are not counted,
+  // and Jupyter notebooks are counted as the Python they contain.
+  const MARKUP = new Set(['HTML', 'CSS', 'SCSS', 'Sass', 'Less', 'TeX', 'Markdown', 'Roff', 'Makefile', 'Procfile']);
+  const ALIAS = { 'Jupyter Notebook': 'Python' };
+  const COLORS = { Python: '#3572A5' };
   const langs = new Map();
   for (const r of langRepos) for (const e of r.languages.edges) {
-    const cur = langs.get(e.node.name) || { size: 0, color: e.node.color || MUTED };
-    cur.size += e.size; langs.set(e.node.name, cur);
+    if (MARKUP.has(e.node.name)) continue;
+    const name = ALIAS[e.node.name] || e.node.name;
+    const cur = langs.get(name) || { size: 0, color: COLORS[name] || e.node.color || MUTED };
+    cur.size += e.size; langs.set(name, cur);
   }
   const top = [...langs.entries()].sort((a, b) => b[1].size - a[1].size).slice(0, 6);
   const total = top.reduce((a, [, v]) => a + v.size, 0) || 1;
@@ -78,7 +85,7 @@ function statsCard(u) {
   }).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" ${FONT}>
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="14" fill="${BG}" stroke="${LINE}"/>
-<text x="30" y="42" fill="${GOLD}" font-size="18" font-weight="700">${process.env.PROFILE_TOKEN ? 'Top languages · all repos' : 'Top languages'}</text>
+<text x="30" y="42" fill="${GOLD}" font-size="18" font-weight="700">${process.env.PROFILE_TOKEN ? 'Programming languages · all repos' : 'Programming languages'}</text>
 <text x="470" y="42" fill="${GOLD}" font-size="18" font-weight="700">GitHub stats</text>
 <line x1="440" y1="30" x2="440" y2="${H - 30}" stroke="${LINE}"/>
 <g transform="translate(0 70)"><clipPath id="c"><rect x="30" y="0" width="380" height="10" rx="5"/></clipPath><g clip-path="url(#c)">${bar}</g></g>

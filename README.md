@@ -26,9 +26,9 @@
 class Omar:
     location   = "Nouakchott, Mauritania 🇲🇷"
     education  = "MLDS Master's student · FST, Université de Nouakchott"
-    focus      = ["Python automation", "Applied ML & NLP", "Network & security tooling"]
-    also_build = ["Full-stack web apps", "iOS & Android games inspired by Mauritania"]
-    team       = "Captain of MAURINIGHT (Nuit de l'Info and coding contests)"
+    focus      = ["Python automation", "Applied ML", "Security tooling"]
+    also_build = ["Full-stack web apps", "iOS & Android games"]
+    team       = "Captain of MAURINIGHT · Nuit de l'Info"
     languages  = ["Arabic", "Hassaniya", "French", "English"]
 
     def open_to(self):
