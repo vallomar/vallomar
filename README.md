@@ -30,7 +30,7 @@ class Omar:
     focus      = ["Python automation", "Applied ML", "Security tooling"]
     also_build = ["Full-stack web apps", "iOS & Android games"]
     team       = "Captain of MAURINIGHT · Nuit de l'Info"
-    languages  = ["Arabic", "Hassaniya", "French", "English"]
+    languages  = ["Arabic", "French", "English"]
 
     contact    = "mdvallahmedomar@gmail.com"
 
