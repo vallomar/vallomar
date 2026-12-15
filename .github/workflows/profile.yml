@@ -25,6 +25,8 @@ jobs:
         run: node .github/scripts/cards.mjs ${{ github.repository_owner }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: add a read-only token as the PROFILE_TOKEN secret to include private repos in the stats.
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
 
       - name: Contribution snake
         uses: Platane/snk@v3

@@ -7,13 +7,19 @@ import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
 const [user = 'vallomar', mock] = process.argv.slice(2);
 const GOLD = '#e9c46a', BG = '#0d1117', TEXT = '#c9d1d9', MUTED = '#8b949e', LINE = '#30363d';
 
+// Repos whose code is mostly third-party (e.g. a WordPress install) are left out of the language stats.
+const EXCLUDE = new Set((process.env.EXCLUDE_REPOS || 'wordpress,l2-proje-web,web').split(',').map((s) => s.trim().toLowerCase()));
+// With a PROFILE_TOKEN secret (read-only access to your repos) the cards also count private repositories.
+const TOKEN = process.env.PROFILE_TOKEN || process.env.GITHUB_TOKEN;
+const PRIVACY = process.env.PROFILE_TOKEN ? '' : 'privacy:PUBLIC, ';
+
 const QUERY = `query($login:String!){ user(login:$login){
   followers{totalCount}
   pullRequests{totalCount}
   issues{totalCount}
-  repositories(ownerAffiliations:OWNER, privacy:PUBLIC, isFork:false, first:100, orderBy:{field:STARGAZERS,direction:DESC}){
+  repositories(ownerAffiliations:OWNER, ${PRIVACY}isFork:false, first:100, orderBy:{field:STARGAZERS,direction:DESC}){
     totalCount
-    nodes{ stargazerCount languages(first:8, orderBy:{field:SIZE,direction:DESC}){ edges{ size node{ name color } } } }
+    nodes{ name isPrivate stargazerCount languages(first:8, orderBy:{field:SIZE,direction:DESC}){ edges{ size node{ name color } } } }
   }
   contributionsCollection{
     totalCommitContributions restrictedContributionsCount
@@ -25,7 +31,7 @@ async function load() {
   if (mock) return JSON.parse(readFileSync(mock, 'utf8'));
   const res = await fetch('https://api.github.com/graphql', {
     method: 'POST',
-    headers: { Authorization: `bearer ${process.env.GITHUB_TOKEN}`, 'Content-Type': 'application/json', 'User-Agent': 'profile-cards' },
+    headers: { Authorization: `bearer ${TOKEN}`, 'Content-Type': 'application/json', 'User-Agent': 'profile-cards' },
     body: JSON.stringify({ query: QUERY, variables: { login: user } }),
   });
   const json = await res.json();
@@ -39,19 +45,20 @@ const FONT = `font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif"`
 
 function statsCard(u) {
   const repos = u.repositories.nodes;
-  const stars = repos.reduce((a, r) => a + r.stargazerCount, 0);
+  const langRepos = repos.filter((r) => !EXCLUDE.has(r.name.toLowerCase()));
+  const stars = repos.filter((r) => !r.isPrivate).reduce((a, r) => a + r.stargazerCount, 0);
   const cc = u.contributionsCollection;
   const items = [
     ['★', 'Stars earned', stars],
     ['⎇', 'Commits (last year)', cc.totalCommitContributions + cc.restrictedContributionsCount],
     ['⇄', 'Pull requests', u.pullRequests.totalCount],
     ['◎', 'Issues', u.issues.totalCount],
-    ['▣', 'Public repos', u.repositories.totalCount],
+    ['▣', process.env.PROFILE_TOKEN ? 'Repositories' : 'Public repos', u.repositories.totalCount],
     ['♥', 'Followers', u.followers.totalCount],
   ];
   // languages by total bytes
   const langs = new Map();
-  for (const r of repos) for (const e of r.languages.edges) {
+  for (const r of langRepos) for (const e of r.languages.edges) {
     const cur = langs.get(e.node.name) || { size: 0, color: e.node.color || MUTED };
     cur.size += e.size; langs.set(e.node.name, cur);
   }
@@ -71,7 +78,7 @@ function statsCard(u) {
   }).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" ${FONT}>
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="14" fill="${BG}" stroke="${LINE}"/>
-<text x="30" y="42" fill="${GOLD}" font-size="18" font-weight="700">Top languages</text>
+<text x="30" y="42" fill="${GOLD}" font-size="18" font-weight="700">${process.env.PROFILE_TOKEN ? 'Top languages · all repos' : 'Top languages'}</text>
 <text x="470" y="42" fill="${GOLD}" font-size="18" font-weight="700">GitHub stats</text>
 <line x1="440" y1="30" x2="440" y2="${H - 30}" stroke="${LINE}"/>
 <g transform="translate(0 70)"><clipPath id="c"><rect x="30" y="0" width="380" height="10" rx="5"/></clipPath><g clip-path="url(#c)">${bar}</g></g>

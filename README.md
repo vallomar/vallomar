@@ -1,107 +1,141 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="OmarMedvall — software developer, applied ML and Python automation, from Nouakchott, Mauritania" />
+  <img src="assets/banner.svg" width="100%" alt="OmarMedvall — software developer: Python, applied ML, security tooling, apps and games. Nouakchott, Mauritania." />
 </p>
 
 <p align="center">
-  <a href="https://github.com/vallomar/murabba">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=E9C46A&center=true&vCenter=true&width=760&lines=I+build+tools+people+actually+use+%E2%9C%A6;Python+automation+%C2%B7+Applied+ML+%C2%B7+Full-stack;Creator+of+Murabba+%E2%80%94+square+Kufic+generator;Apps+%26+games+inspired+by+Mauritania+%F0%9F%87%B2%F0%9F%87%B7" alt="Typing intro" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Python+developer+%C2%B7+Applied+ML+%C2%B7+Automation;Network+%26+security+tooling+in+Python;Apps+and+games+inspired+by+Mauritania+%F0%9F%87%B2%F0%9F%87%B7;Captain+of+team+MAURINIGHT" alt="Typing intro" />
 </p>
 
 <p align="center">
-  <a href="https://vallomar.github.io/murabba/"><img src="https://img.shields.io/badge/Murabba-Live%20demo-e9c46a?style=for-the-badge&logo=githubpages&logoColor=0d1117" alt="Murabba live demo" /></a>
-  <a href="https://mauriserv.org"><img src="https://img.shields.io/badge/MauriServ-Website-0a5a73?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MauriServ" /></a>
-  <a href="https://apps.apple.com/la/app/%D8%A7%D9%84%D8%A8%D9%88%D9%82-lbo9/id6788032205"><img src="https://img.shields.io/badge/App%20Store-LBO9-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="LBO9 on the App Store" /></a>
-  <a href="https://omarvall.itch.io/lbou9"><img src="https://img.shields.io/badge/itch.io-Games-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io" /></a>
-  <a href="https://pypi.org/project/smartcolumns/"><img src="https://img.shields.io/badge/PyPI-smartcolumns-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="smartcolumns on PyPI" /></a>
   <a href="https://www.linkedin.com/in/omar-medvall-ahmed-med"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://mauriserv.org"><img src="https://img.shields.io/badge/MauriServ-Website-0a5a73?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MauriServ" /></a>
+  <a href="https://apps.apple.com/la/app/%D8%A7%D9%84%D8%A8%D9%88%D9%82-lbo9/id6788032205"><img src="https://img.shields.io/badge/App%20Store-My%20apps-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" /></a>
+  <a href="https://omarvall.itch.io/lbou9"><img src="https://img.shields.io/badge/itch.io-Games-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io" /></a>
+  <a href="https://pypi.org/project/smartcolumns/"><img src="https://img.shields.io/badge/PyPI-smartcolumns-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vallomar&label=Profile%20views&color=e9c46a&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=vallomar&label=Profile%20views&color=22d3ee&style=flat-square" alt="Profile views" />
   <a href="https://github.com/vallomar?tab=followers"><img src="https://img.shields.io/github/followers/vallomar?label=Followers&style=flat-square&color=0a5a73" alt="Followers" /></a>
-  <a href="https://github.com/vallomar/murabba/stargazers"><img src="https://img.shields.io/github/stars/vallomar?label=Stars&style=flat-square&color=0d2252" alt="Total stars" /></a>
+  <img src="https://img.shields.io/badge/Based%20in-Nouakchott%20%F0%9F%87%B2%F0%9F%87%B7-0b1d3f?style=flat-square" alt="Based in Nouakchott" />
 </p>
-
-<p align="center"><img src="assets/divider.svg" width="70%" alt="" /></p>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="30" /> About me
 
-<table>
-<tr>
-<td width="62%" valign="top">
+```python
+class Omar:
+    location   = "Nouakchott, Mauritania 🇲🇷"
+    education  = "MLDS Master's student · FST, Université de Nouakchott"
+    focus      = ["Python automation", "Applied ML & NLP", "Network & security tooling"]
+    also_build = ["Full-stack web apps", "iOS & Android games inspired by Mauritania"]
+    team       = "Captain of MAURINIGHT (Nuit de l'Info and coding contests)"
+    languages  = ["Arabic", "Hassaniya", "French", "English"]
 
-- 🧠 I build **Python tools for automation and applied machine learning**: Hugging Face models for summarization and Q&A, packet capture, and traffic analysis.
-- 🧩 I build **full-stack apps** too: Spring Boot + Angular, Next.js + Supabase, and Streamlit dashboards.
-- 🎮 I make **Android and iOS apps and games inspired by Mauritania**, like **L9OUL** and **LBO9**.
-- ✦ I'm building **[Murabba](https://github.com/vallomar/murabba)**, a tool that turns any word into square Kufic calligraphy. The logo on the right was made with it.
-- 🏆 I'm captain of team **MAURINIGHT** in coding competitions such as Nuit de l'Info.
-- 🎓 I'm an **MLDS Master's student** at **FST, Université de Nouakchott**.
-- 🤝 I'm open to collaborations, open source and freelance work.
-
-</td>
-<td width="38%" align="center">
-  <a href="https://vallomar.github.io/murabba/#t=%D8%B9%D9%85%D8%B1&l=square&d=3&k=24&th=lapis&s=tile&f=1">
-    <img src="assets/kufi-omar.svg" width="260" alt="My name, عمر (Omar), in square Kufic. Made with Murabba" />
-  </a>
-  <br /><sub><b>عمر</b> in square Kufic, made with <a href="https://github.com/vallomar/murabba">Murabba</a></sub>
-</td>
-</tr>
-</table>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Star.png" width="30" /> Featured: Murabba
-
-<p align="center">
-  <a href="https://vallomar.github.io/murabba/"><img src="https://raw.githubusercontent.com/vallomar/murabba/main/docs/gallery/omar.png" width="23%" alt="عمر" /></a>
-  <a href="https://vallomar.github.io/murabba/"><img src="https://raw.githubusercontent.com/vallomar/murabba/main/docs/gallery/mauritania.png" width="23%" alt="موريتانيا" /></a>
-  <a href="https://vallomar.github.io/murabba/"><img src="https://raw.githubusercontent.com/vallomar/murabba/main/docs/gallery/kufi.png" width="23%" alt="KUFI" /></a>
-  <a href="https://vallomar.github.io/murabba/"><img src="https://raw.githubusercontent.com/vallomar/murabba/main/docs/gallery/salam.png" width="23%" alt="سلام" /></a>
-</p>
-<p align="center">
-  Type any word in Arabic or English and get geometric <b>square Kufic</b> calligraphy, with recursive compositions, 8 themes and export to SVG, PNG or animated SVG. It runs entirely in the browser and has no dependencies.<br /><br />
-  <a href="https://vallomar.github.io/murabba/"><img src="https://img.shields.io/badge/✦%20Try%20it%20live-e9c46a?style=for-the-badge" alt="Try it live" /></a>
-  <a href="https://github.com/vallomar/murabba"><img src="https://img.shields.io/github/stars/vallomar/murabba?style=for-the-badge&logo=github&label=Star&color=0d2252" alt="Star Murabba" /></a>
-</p>
+    def open_to(self):
+        return ["internships", "freelance", "open-source collaborations"]
+```
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="30" /> Projects
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/vallomar/murabba"><img src="assets/murabba.svg" width="100%" alt="Murabba: any word to square Kufic calligraphy" /></a></td>
-<td width="50%"><a href="https://github.com/vallomar/musee-reussites-2046"><img src="assets/museum.svg" width="100%" alt="Musée des réussites de l'Humanité" /></a></td>
+<td width="50%" valign="top">
+<a href="https://github.com/vallomar/musee-reussites-2046"><img src="assets/thumbs/musee.jpg" width="100%" alt="Musée des réussites de l’Humanité" /></a>
+<h3><a href="https://github.com/vallomar/musee-reussites-2046">Musée des réussites de l’Humanité</a></h3>
+Nuit de l’Info 2026 team project: a virtual museum, an MCP server so any AI assistant can visit it, and an offline guide.<br /><br />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/MCP-6E40C9?style=flat-square" alt="MCP" />
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/vallomar/Mousaaid_ai"><img src="assets/thumbs/mousaaid.jpg" width="100%" alt="Moussaaid Public · المساعد العمومي" /></a>
+<h3><a href="https://github.com/vallomar/Mousaaid_ai">Moussaaid Public · المساعد العمومي</a></h3>
+Assistant for finding public services in French and Arabic. Works offline and on slow connections.<br /><br />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" /> <img src="https://img.shields.io/badge/FR%20%2F%20AR-0a5a73?style=flat-square" alt="FR %2F AR" />
+</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vallomar/smartcolumns"><img src="assets/smartcolumns.svg" width="100%" alt="smartcolumns" /></a></td>
-<td><a href="https://github.com/vallomar/AI-Summerizer-A-Q-App"><img src="assets/summarizer.svg" width="100%" alt="AI Summarizer and Q&A" /></a></td>
+<td width="50%" valign="top">
+<a href="https://github.com/vallomar/AI-Summerizer-A-Q-App"><img src="assets/thumbs/summarizer.jpg" width="100%" alt="AI Summarizer + Auto Q&amp;A" /></a>
+<h3><a href="https://github.com/vallomar/AI-Summerizer-A-Q-App">AI Summarizer + Auto Q&amp;A</a></h3>
+Summarizes long text in EN/FR/AR and generates revision questions with answers, using Hugging Face models.<br /><br />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/vallomar/bac_system"><img src="assets/thumbs/bac.jpg" width="100%" alt="Mauri-Fast · bac_system" /></a>
+<h3><a href="https://github.com/vallomar/bac_system">Mauri-Fast · bac_system</a></h3>
+Fast search and analytics over Mauritanian baccalaureate result files: import, filter by wilaya and grade, charts.<br /><br />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" /> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+</td>
 </tr>
 <tr>
-<td><a href="https://github.com/vallomar/badget-project"><img src="assets/badge-project.svg" width="100%" alt="Badge management" /></a></td>
-<td><a href="https://github.com/vallomar/bac_system"><img src="assets/bac-system.svg" width="100%" alt="bac_system" /></a></td>
+<td width="50%" valign="top">
+<a href="https://github.com/vallomar/smartcolumns"><img src="assets/thumbs/smartcolumns.jpg" width="100%" alt="smartcolumns" /></a>
+<h3><a href="https://github.com/vallomar/smartcolumns">smartcolumns</a></h3>
+Python package that detects column meaning in messy CSV/Excel files in French, Arabic and English. Published on PyPI.<br /><br />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PyPI-3775A9?style=flat-square&logo=pypi&logoColor=white" alt="PyPI" />
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/vallomar/Orchestration-system"><img src="assets/thumbs/orchestration.jpg" width="100%" alt="Orchestration system" /></a>
+<h3><a href="https://github.com/vallomar/Orchestration-system">Orchestration system</a></h3>
+Runs ML training workers in parallel vs. sequentially as OS processes and monitors CPU and memory per worker.<br /><br />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/psutil-4B8BBE?style=flat-square" alt="psutil" /> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/vallomar/fleetsense-team9"><img src="assets/thumbs/fleetsense.jpg" width="100%" alt="FleetSense" /></a>
+<h3><a href="https://github.com/vallomar/fleetsense-team9">FleetSense</a></h3>
+Team data project analysing a full year of NYC trips: busiest zones, hours, weekdays and charges.<br /><br />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Data%20analysis-0a5a73?style=flat-square" alt="Data analysis" />
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/vallomar/badget-project"><img src="assets/thumbs/badget.jpg" width="100%" alt="Badge management" /></a>
+<h3><a href="https://github.com/vallomar/badget-project">Badge management</a></h3>
+Employee badge management: Spring Boot REST API, Angular interface and MySQL.<br /><br />
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/vallomar/traceless-web-lite"><img src="assets/thumbs/traceless.jpg" width="100%" alt="TraceLess Web" /></a>
+<h3><a href="https://github.com/vallomar/traceless-web-lite">TraceLess Web</a></h3>
+A minimal, low-bandwidth, privacy-first website built for Nuit de l’Info.<br /><br />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Privacy-238636?style=flat-square" alt="Privacy" />
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/vallomar/murabba"><img src="assets/thumbs/murabba.jpg" width="100%" alt="Murabba · مربّع" /></a>
+<h3><a href="https://github.com/vallomar/murabba">Murabba · مربّع</a></h3>
+Turns any Arabic or English word into square Kufic calligraphy, exported as SVG or PNG.<br /><br />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/SVG-FFB13B?style=flat-square&logo=svg&logoColor=black" alt="SVG" />
+</td>
 </tr>
 </table>
 
-<details>
-<summary><b>More projects</b></summary>
-<br />
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked%20with%20Key.png" width="30" /> Security &amp; networking lab <sub><sup>private repos</sup></sub>
+
+I build and study network and security tools in Python. I only test them on my own machines and networks, or ones I have permission to test, so these repositories stay **private**.
+
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/vallomar/Orchestration-system"><img src="assets/orchestration.svg" width="100%" alt="Orchestration system" /></a></td>
-<td width="50%"><a href="https://github.com/vallomar/traceless-web-lite"><img src="assets/traceless.svg" width="100%" alt="TraceLess Web" /></a></td>
+<td width="50%" valign="top"><h3>📡 Packet sniffer</h3>Captures live network traffic and decodes it by protocol for analysis and troubleshooting.<br /><br /><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Raw%20sockets-24292F?style=flat-square" alt="Raw sockets" /> <img src="https://img.shields.io/badge/TCP%2FIP-0a5a73?style=flat-square" alt="TCP%2FIP" /></td>
+<td width="50%" valign="top"><h3>📶 Wi-Fi auditing</h3>Scripts that audit the security of wireless networks I own: discovery, signal and encryption checks.<br /><br /><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Wi--Fi-0a5a73?style=flat-square" alt="Wi--Fi" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" /></td>
 </tr>
 <tr>
-<td><a href="https://github.com/vallomar/Mousaaid_ai"><img src="assets/mousaaid.svg" width="100%" alt="Moussaaid" /></a></td>
-<td><a href="https://github.com/vallomar/wa9d"><img src="assets/wa9d.svg" width="100%" alt="wa9d" /></a></td>
+<td width="50%" valign="top"><h3>🛡️ Penetration-testing lab</h3>Client/server and remote-access experiments in an isolated lab, used to learn how attacks work and how to detect them.<br /><br /><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Sockets-24292F?style=flat-square" alt="Sockets" /> <img src="https://img.shields.io/badge/Red%20%26%20blue%20team-8B0000?style=flat-square" alt="Red %26 blue team" /></td>
+<td width="50%" valign="top"><h3>🖥️ System reconnaissance</h3>Tools that collect host, network-interface and process information for audits and incident response.<br /><br /><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/psutil-4B8BBE?style=flat-square" alt="psutil" /> <img src="https://img.shields.io/badge/Automation-238636?style=flat-square" alt="Automation" /></td>
 </tr>
 </table>
-</details>
+
+<sub>Code available on request for educational or authorized review.</sub>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Video%20Game.png" width="30" /> Apps and games
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="https://apps.apple.com/us/app/id6834616777"><b>L9OUL</b></a><br /><sub>Horror-survival game based on Mauritanian folklore</sub><br /><br /><a href="https://apps.apple.com/us/app/id6834616777"><img src="https://img.shields.io/badge/App%20Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store" /></a></td>
-<td width="33%" align="center"><a href="https://apps.apple.com/la/app/%D8%A7%D9%84%D8%A8%D9%88%D9%82-lbo9/id6788032205"><b>LBO9 · البوق</b></a><br /><sub>Mauritanian card game</sub><br /><br /><a href="https://apps.apple.com/la/app/%D8%A7%D9%84%D8%A8%D9%88%D9%82-lbo9/id6788032205"><img src="https://img.shields.io/badge/App%20Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store" /></a> <a href="https://omarvall.itch.io/lbou9"><img src="https://img.shields.io/badge/Android-itch.io-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android on itch.io" /></a></td>
-<td width="33%" align="center"><a href="https://mauriserv.org"><b>MauriServ</b></a><br /><sub>Digital services website and Telegram bot</sub><br /><br /><a href="https://mauriserv.org"><img src="https://img.shields.io/badge/Website-0a5a73?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a> <a href="https://t.me/MauriServ_bot"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram bot" /></a></td>
+<td width="20%" align="center" valign="top"><a href="https://apps.apple.com/us/app/id6834616777"><img src="assets/thumbs/l9oul.jpg" width="100%" alt="L9OUL" /></a><br /><b><a href="https://apps.apple.com/us/app/id6834616777">L9OUL</a></b><br /><sub>Horror-survival game based on Mauritanian folklore</sub><br /><br /><a href="https://apps.apple.com/us/app/id6834616777"><img src="https://img.shields.io/badge/App%20Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store" /></a></td>
+<td width="20%" align="center" valign="top"><a href="https://apps.apple.com/la/app/%D8%A7%D9%84%D8%A8%D9%88%D9%82-lbo9/id6788032205"><img src="assets/thumbs/lbo9.jpg" width="100%" alt="LBO9" /></a><br /><b><a href="https://apps.apple.com/la/app/%D8%A7%D9%84%D8%A8%D9%88%D9%82-lbo9/id6788032205">LBO9 · البوق</a></b><br /><sub>Mauritanian card game</sub><br /><br /><a href="https://apps.apple.com/la/app/%D8%A7%D9%84%D8%A8%D9%88%D9%82-lbo9/id6788032205"><img src="https://img.shields.io/badge/App%20Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store" /></a> <a href="https://omarvall.itch.io/lbou9"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" /></a></td>
+<td width="20%" align="center" valign="top"><img src="assets/thumbs/ghazwani.jpg" width="100%" alt="Ghazwani" /><br /><b>Ghazwani · Face Race</b><br /><sub>iPhone face-racing and singing-battle game</sub><br /><br /><img src="https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" /> <img src="https://img.shields.io/badge/SpriteKit-000000?style=flat-square&logo=apple&logoColor=white" alt="SpriteKit" /></td>
+<td width="20%" align="center" valign="top"><a href="https://mauriserv.org"><img src="assets/thumbs/mauriserv.jpg" width="100%" alt="MauriServ" /></a><br /><b><a href="https://mauriserv.org">MauriServ</a></b><br /><sub>Digital services website and Telegram bot</sub><br /><br /><a href="https://mauriserv.org"><img src="https://img.shields.io/badge/Website-0a5a73?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a> <a href="https://t.me/MauriServ_bot"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a></td>
+<td width="20%" align="center" valign="top"><a href="https://github.com/vallomar/wa9d"><img src="assets/thumbs/wa9d.jpg" width="100%" alt="wa9d" /></a><br /><b><a href="https://github.com/vallomar/wa9d">wa9d</a></b><br /><sub>Native Android platformer</sub><br /><br /><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" /></td>
 </tr>
 </table>
 
@@ -158,14 +192,12 @@
   <br /><sub>Pull Shark ×2 · YOLO · Quickdraw</sub>
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="70%" alt="" /></p>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/omar-medvall-ahmed-med"><img src="https://img.shields.io/badge/Let's%20connect-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/vallomar?tab=repositories"><img src="https://img.shields.io/badge/Explore-All%20repositories-e9c46a?style=flat-square&logo=github&logoColor=0d1117" alt="All repositories" /></a>
 </p>
 
 <p align="center">
-  <b>If something here helped you or made you smile, a ⭐ on <a href="https://github.com/vallomar/murabba">Murabba</a> goes a long way.</b><br />
+  <b>Thanks for visiting. If a project here helped you, a ⭐ is always appreciated.</b><br />
   <sub>Made with ♥ in Nouakchott, Mauritania 🇲🇷</sub>
 </p>
