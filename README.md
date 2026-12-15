@@ -14,6 +14,7 @@
   <a href="https://apps.apple.com/la/app/%D8%A7%D9%84%D8%A8%D9%88%D9%82-lbo9/id6788032205"><img src="https://img.shields.io/badge/App%20Store-LBO9-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="LBO9 on the App Store" /></a>
   <a href="https://omarvall.itch.io/lbou9"><img src="https://img.shields.io/badge/itch.io-Games-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io" /></a>
   <a href="https://pypi.org/project/smartcolumns/"><img src="https://img.shields.io/badge/PyPI-smartcolumns-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="smartcolumns on PyPI" /></a>
+  <a href="https://www.linkedin.com/in/omar-medvall-ahmed-med"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
@@ -35,7 +36,7 @@
 - 🎮 I make **Android and iOS apps and games inspired by Mauritania**, like **L9OUL** and **LBO9**.
 - ✦ I'm building **[Murabba](https://github.com/vallomar/murabba)**, a tool that turns any word into square Kufic calligraphy. The logo on the right was made with it.
 - 🏆 I'm captain of team **MAURINIGHT** in coding competitions such as Nuit de l'Info.
-- 🎓 I study at **FST, Université de Nouakchott**.
+- 🎓 I'm an **MLDS Master's student** at **FST, Université de Nouakchott**.
 - 🤝 I'm open to collaborations, open source and freelance work.
 
 </td>
@@ -132,11 +133,13 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" width="30" /> GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vallomar&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=e9c46a&icon_color=e9c46a&text_color=c9d1d9&rank_icon=github" height="170" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=vallomar&hide_border=true&background=0d1117&ring=e9c46a&fire=e9c46a&currStreakLabel=e9c46a&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" height="170" alt="Contribution streak" />
+  <img src="https://raw.githubusercontent.com/vallomar/vallomar/output/stats.svg" width="100%" alt="Top languages and GitHub stats" />
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vallomar&bg_color=0d1117&color=c9d1d9&line=e9c46a&point=ffffff&area=true&area_color=e9c46a&hide_border=true&custom_title=Contribution%20activity" width="100%" alt="Contribution activity graph" />
+  <img src="https://streak-stats.demolab.com?user=vallomar&hide_border=true&background=0d1117&ring=e9c46a&fire=e9c46a&currStreakLabel=e9c46a&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" width="100%" alt="Contribution streak" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vallomar/vallomar/output/activity.svg" width="100%" alt="Contributions over the last 60 days" />
 </p>
 <p align="center">
   <picture>
@@ -156,6 +159,11 @@
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="70%" alt="" /></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/omar-medvall-ahmed-med"><img src="https://img.shields.io/badge/Let's%20connect-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/vallomar?tab=repositories"><img src="https://img.shields.io/badge/Explore-All%20repositories-e9c46a?style=flat-square&logo=github&logoColor=0d1117" alt="All repositories" /></a>
+</p>
 
 <p align="center">
   <b>If something here helped you or made you smile, a ⭐ on <a href="https://github.com/vallomar/murabba">Murabba</a> goes a long way.</b><br />

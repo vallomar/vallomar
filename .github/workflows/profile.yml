@@ -1,8 +1,8 @@
-name: Contribution snake
+name: Profile cards & snake
 
 on:
   schedule:
-    - cron: "17 */12 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -15,13 +15,27 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: Platane/snk@v3
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Stats and activity cards (self-hosted, no third-party server)
+        run: node .github/scripts/cards.mjs ${{ github.repository_owner }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Contribution snake
+        uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#e9c46a&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
-      - uses: crazy-max/ghaction-github-pages@v4
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
