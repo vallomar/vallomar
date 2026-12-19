@@ -207,10 +207,6 @@ I build and study network and security tools in Python. I only test them on my o
   <img src="https://skillicons.dev/icons?i=python,java,ts,js,kotlin,php,r,html,css&theme=dark" alt="Python, Java, TypeScript, JavaScript, Kotlin, PHP, R, HTML, CSS" />
 </p>
 <p align="center">
-  <b>Frontend and mobile</b><br /><br />
-  <img src="https://skillicons.dev/icons?i=react,angular,nextjs,vite,tailwind,sass,androidstudio,gradle&theme=dark" alt="React, Angular, Next.js, Vite, Tailwind, Sass, Android Studio, Gradle" />
-</p>
-<p align="center">
   <b>Machine learning, deep learning and data science</b><br /><br />
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,r&theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, R" />
   <br /><br />
@@ -221,6 +217,10 @@ I build and study network and security tools in Python. I only test them on my o
 <p align="center">
   <b>MLOps, model serving and ML apps</b><br /><br />
   <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" /> <img src="https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white" alt="DVC" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white" alt="Gradio" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
+</p>
+<p align="center">
+  <b>Frontend and mobile</b><br /><br />
+  <img src="https://skillicons.dev/icons?i=react,angular,nextjs,vite,tailwind,sass,androidstudio,gradle&theme=dark" alt="React, Angular, Next.js, Vite, Tailwind, Sass, Android Studio, Gradle" />
 </p>
 <p align="center">
   <b>Backend and databases</b><br /><br />
