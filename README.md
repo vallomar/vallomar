@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://omarvall.vercel.app"><img src="https://img.shields.io/badge/Portfolio-omarvall.vercel.app-22d3ee?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio: omarvall.vercel.app" /></a>
   <a href="mailto:mdvallahmedomar@gmail.com"><img src="https://img.shields.io/badge/Email-mdvallahmedomar%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: mdvallahmedomar@gmail.com" /></a>
   <a href="https://www.linkedin.com/in/omar-medvall-ahmed-med"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://mauriserv.org"><img src="https://img.shields.io/badge/MauriServ-Website-0a5a73?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MauriServ" /></a>
