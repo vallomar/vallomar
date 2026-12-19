@@ -39,7 +39,7 @@ class Omar:
         return ["internships", "freelance", "open-source collaborations"]
 ```
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Brain.png" width="30" /> Machine learning &amp; data science
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Brain.png" width="30" /> Machine learning &amp; data science
 
 <table>
 <tr>
