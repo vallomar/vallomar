@@ -46,6 +46,34 @@ class Omar:
 <tr>
 <td>
 
+### ⚙️ [Customer Churn MLOps: from raw data to a served model](https://github.com/vallomar/customer-churn-mlops)
+
+An end-to-end **MLOps** project built around everything that surrounds a model: data **versioned with DVC**, two scikit-learn pipelines (Logistic Regression vs Random Forest) **tracked in MLflow**, the best run picked automatically by F1 and **registered as `@champion`** in the MLflow Model Registry, served through a **FastAPI** `/predict` endpoint, and **tested in CI** with GitHub Actions on every push.
+
+```text
+DVC data stage ─► train + log (MLflow) ─► best F1 ─► Model Registry @champion ─► FastAPI /predict
+                                                                    └──────────► pytest in GitHub Actions
+```
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vallomar/customer-churn-mlops/main/docs/images/mlflow-experiment-runs.png" width="49%" alt="MLflow experiment runs compared" />
+  <img src="https://raw.githubusercontent.com/vallomar/customer-churn-mlops/main/docs/images/mlflow-model-registry.png" width="49%" alt="MLflow Model Registry with the champion alias" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vallomar/customer-churn-mlops/main/docs/images/fastapi-predict.png" width="60%" alt="FastAPI prediction" />
+</p>
+
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" /> <img src="https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white" alt="DVC" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" /> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
+&nbsp; <a href="https://github.com/vallomar/customer-churn-mlops"><img src="https://img.shields.io/badge/Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Code" /></a> <a href="https://github.com/vallomar/customer-churn-mlops/actions/workflows/ci.yml"><img src="https://github.com/vallomar/customer-churn-mlops/actions/workflows/ci.yml/badge.svg" alt="CI status" /></a>
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### 🛡️ [Intrusion Detection with Machine Learning](https://github.com/vallomar/ids-ml-unsw-nb15)
 
 **LSTM vs Random Forest vs XGBoost** on the UNSW-NB15 network-traffic dataset (175k flows, 9 attack families), with strict **data-leakage control**: identifiers and test-bed artifacts removed, 74k duplicates dropped *before* the split, a stratified split by attack family, scalers fitted on train only, and feature selection by **mutual information validated with SHAP** (60 → 25 features).
