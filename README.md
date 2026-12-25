@@ -100,6 +100,7 @@ DVC data stage ─► train + log (MLflow) ─► best F1 ─► Model Registry 
 </table>
 
 **More ML work:**
+[Spam detection: LSTM vs Random Forest](https://github.com/vallomar/ids-ml-unsw-nb15/tree/main/TP10) (PyTorch, Spambase) ·
 [MLOps pipelines](https://github.com/vallomar/mlops-tps) (MLflow, DVC, CI) ·
 [AI Summarizer + Q&amp;A](https://github.com/vallomar/AI-Summerizer-A-Q-App) (Transformers, NLP) ·
 [Parallel ML training](https://github.com/vallomar/Orchestration-system) ·
